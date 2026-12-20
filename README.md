@@ -70,5 +70,5 @@ Only five features, skewed prices, an untuned Random Forest, a single train/test
 * `House_Price_Prediction_Stats_Project` : the notebook
 * `train.csv` 
 * `images/`: result plots
-* `report.pdf`, `AI\_use\_log.pdf`: project documents (optional)
+
 
