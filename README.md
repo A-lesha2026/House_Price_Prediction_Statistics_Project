@@ -2,7 +2,7 @@
 
 A semester project that studies house prices with descriptive statistics, probability, correlation, two regression models (Linear Regression and Random Forest) and a 95% prediction interval.
 
-**Team:**Alesha\_Ali, Maryam\_Shabbir · **Course:** Data\_Science · **Date:** December 2026
+**Team:** Alesha\_Ali, Maryam\_Shabbir · **Course:** Data\_Science · **Date:** December 2026
 
 ## Problem
 
@@ -44,13 +44,13 @@ How are house prices distributed, how likely is each price range, and can a mode
 
 |Histogram|Box plot|
 |-|-|
-|!\[Histogram](images/histogram.png)|!\[Box plot](images/boxplot.png)|
+|![Histogram](images/histogram.png)|![Box plot](images/boxplot.png)|
 
 |Normal curve|Living area vs price|
 |-|-|
-|!\[Normal curve](images/normal-curve.png)|!\[Scatter](images/scatter-area-vs-price.png)|
+|![Normal curve](images/normal-curve.png)|![Scatter](images/scatter-area-vs-price.png)|
 
-!\[Actual vs predicted](images/actual-vs-predicted.png)
+![Actual vs predicted](images/actual-vs-predicted.png)
 
 ## How to run
 
@@ -68,8 +68,8 @@ Only five features, skewed prices, an untuned Random Forest, a single train/test
 
 ## Files
 
-* `Untitled3.ipynb` (rename it, for example `house\_price\_analysis.ipynb`): the notebook
-* `train.csv` or a link to it
+* `House_Price_Prediction_Stats_Project` : the notebook
+* `train.csv` 
 * `images/`: result plots
 * `report.pdf`, `AI\_use\_log.pdf`: project documents (optional)
 
