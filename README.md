@@ -41,16 +41,15 @@ How are house prices distributed, how likely is each price range, and can a mode
 |95% CI for mean price|$176,843 to $184,999|
 
 ## Screenshots
+| Histogram | Box plot |
+|---|---|
+| ![Histogram](histogram.png) | ![Box plot](boxplot.png) |
 
-|Histogram|Box plot|
-|-|-|
-|![Histogram](images/histogram.png)|![Box plot](images/boxplot.png)|
+| Normal curve | Living area vs price |
+|---|---|
+| ![Normal curve](normal-curve.png) | ![Scatter](scatter-area-vs-price.png) |
 
-|Normal curve|Living area vs price|
-|-|-|
-|![Normal curve](images/normal-curve.png)|![Scatter](images/scatter-area-vs-price.png)|
-
-![Actual vs predicted](images/actual-vs-predicted.png)
+![Actual vs predicted](actual-vs-predicted.png)
 
 ## How to run
 
